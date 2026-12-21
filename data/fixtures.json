@@ -1,12 +1,5 @@
 [
   {
-    "home": "Renaissance Berkane",
-    "away": "Wydad",
-    "competition": "Botola Pro",
-    "round": 11,
-    "dateISO": "2026-12-23T16:00:00.000Z"
-  },
-  {
     "home": "Raja Casablanca",
     "away": "Wydad",
     "competition": "Botola Pro",
@@ -22,16 +15,9 @@
   },
   {
     "home": "Wydad",
-    "away": "Ittihad Tanger",
-    "competition": "Botola Pro",
-    "round": 12,
-    "dateISO": "2026-12-27T18:00:00.000Z"
-  },
-  {
-    "home": "Wydad",
-    "away": "Raja Casablanca",
+    "away": "FAR Rabat",
     "competition": "Botola Pro",
     "round": 8,
-    "dateISO": "2026-12-30T16:00:00.000Z"
+    "dateISO": "2026-12-30T18:00:00.000Z"
   }
 ]

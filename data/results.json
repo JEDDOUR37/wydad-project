@@ -9,15 +9,6 @@
     "date": "2026-12-13"
   },
   {
-    "round": 10,
-    "home": "Wydad",
-    "away": "FUS Rabat",
-    "score": "3 – 3",
-    "result": "draw",
-    "comp": "Botola Pro",
-    "date": "2026-12-11"
-  },
-  {
     "round": 9,
     "home": "CR Khemis Zemamra",
     "away": "Wydad",
@@ -27,21 +18,30 @@
     "date": "2026-12-06"
   },
   {
-    "round": 9,
-    "home": "Hassania Agadir",
+    "round": 7,
+    "home": "Kawkab Marrakech",
     "away": "Wydad",
     "score": "2 – 1",
     "result": "loss",
     "comp": "Botola Pro",
-    "date": "2026-12-05"
+    "date": "2026-11-07"
   },
   {
-    "round": 7,
-    "home": "CR Khemis Zemamra",
-    "away": "Wydad",
-    "score": "1 – 1",
-    "result": "draw",
+    "round": 6,
+    "home": "Wydad",
+    "away": "Moghreb Tétouan",
+    "score": "1 – 0",
+    "result": "win",
     "comp": "Botola Pro",
-    "date": "2026-11-08"
+    "date": "2026-10-31"
+  },
+  {
+    "round": 5,
+    "home": "UTS Rabat",
+    "away": "Wydad",
+    "score": "0 – 1",
+    "result": "win",
+    "comp": "Botola Pro",
+    "date": "2026-10-24"
   }
 ]
