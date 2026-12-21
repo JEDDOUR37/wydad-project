@@ -8,7 +8,10 @@ async function api(path) {
   return r.json();
 }
 
-const isWydad = n => /wydad|widad/i.test(n) && !/temara|fes|fès/i.test(n);
+const isWydad = n => {
+  const s = n.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  return /wydad|widad/i.test(s) && !/temara|fes/i.test(s);
+};
 const name = n => isWydad(n) ? 'Wydad' : n;
 const round = r => Number(String(r).match(/\d+$/)?.[0]) || null;
 const day = iso => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Africa/Casablanca' });
