@@ -1,0 +1,31 @@
+name: Update Botola
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/update-botola.js
+        env:
+          HIGHLIGHTLY_API_KEY: ${{ secrets.HIGHLIGHTLY_API_KEY }}
+      - name: Commit o rebuild dyal Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add data/results.json data/fixtures.json data/standings.json
+          if ! git diff --staged --quiet; then
+            git commit -m "update botola"
+            git push
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || true
+          fi
