@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "source": "Highlightly",
   "table": [
     {
       "pos": 1,
-      "team": "Kawkab Marrakech",
-      "p": 10,
-      "w": 6,
-      "d": 2,
-      "l": 2,
-      "gf": 11,
-      "ga": 8,
-      "pts": 20
-    },
-    {
-      "pos": 2,
       "team": "CODM Meknès",
       "p": 10,
       "w": 6,
       "d": 2,
       "l": 2,
       "gf": 15,
+      "ga": 8,
+      "pts": 20
+    },
+    {
+      "pos": 2,
+      "team": "Kawkab Marrakech",
+      "p": 10,
+      "w": 6,
+      "d": 2,
+      "l": 2,
+      "gf": 11,
       "ga": 8,
       "pts": 20
     },
@@ -48,6 +48,28 @@
     },
     {
       "pos": 5,
+      "team": "Renaissance Berkane",
+      "p": 9,
+      "w": 3,
+      "d": 6,
+      "l": 0,
+      "gf": 11,
+      "ga": 6,
+      "pts": 15
+    },
+    {
+      "pos": 6,
+      "team": "Maghreb de Fès",
+      "p": 9,
+      "w": 4,
+      "d": 3,
+      "l": 2,
+      "gf": 7,
+      "ga": 5,
+      "pts": 15
+    },
+    {
+      "pos": 7,
       "team": "Hassania Agadir",
       "p": 11,
       "w": 4,
@@ -58,18 +80,7 @@
       "pts": 15
     },
     {
-      "pos": 6,
-      "team": "Renaissance Berkane",
-      "p": 8,
-      "w": 3,
-      "d": 5,
-      "l": 0,
-      "gf": 10,
-      "ga": 5,
-      "pts": 14
-    },
-    {
-      "pos": 7,
+      "pos": 8,
       "team": "FAR Rabat",
       "p": 8,
       "w": 4,
@@ -80,7 +91,7 @@
       "pts": 14
     },
     {
-      "pos": 8,
+      "pos": 9,
       "team": "FUS Rabat",
       "p": 10,
       "w": 3,
@@ -91,7 +102,7 @@
       "pts": 13
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "Raja Casablanca",
       "p": 8,
       "w": 3,
@@ -99,17 +110,6 @@
       "l": 2,
       "gf": 9,
       "ga": 8,
-      "pts": 12
-    },
-    {
-      "pos": 10,
-      "team": "Maghreb de Fès",
-      "p": 8,
-      "w": 3,
-      "d": 3,
-      "l": 2,
-      "gf": 6,
-      "ga": 5,
       "pts": 12
     },
     {
@@ -148,23 +148,23 @@
     {
       "pos": 14,
       "team": "Widad Témara",
-      "p": 9,
+      "p": 10,
       "w": 2,
-      "d": 2,
+      "d": 3,
       "l": 5,
-      "gf": 9,
-      "ga": 12,
-      "pts": 7
+      "gf": 10,
+      "ga": 13,
+      "pts": 8
     },
     {
       "pos": 15,
       "team": "Moghreb Tétouan",
-      "p": 10,
+      "p": 11,
       "w": 1,
       "d": 4,
-      "l": 5,
+      "l": 6,
       "gf": 4,
-      "ga": 12,
+      "ga": 13,
       "pts": 7
     },
     {
