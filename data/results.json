@@ -1,5 +1,14 @@
 [
   {
+    "round": 11,
+    "home": "Raja Casablanca",
+    "away": "Wydad",
+    "score": "3 – 2",
+    "result": "loss",
+    "comp": "Botola Pro",
+    "date": "2026-12-24"
+  },
+  {
     "round": 10,
     "home": "Wydad",
     "away": "Maghreb de Fès",
@@ -34,14 +43,5 @@
     "result": "win",
     "comp": "Botola Pro",
     "date": "2026-10-31"
-  },
-  {
-    "round": 5,
-    "home": "UTS Rabat",
-    "away": "Wydad",
-    "score": "0 – 1",
-    "result": "win",
-    "comp": "Botola Pro",
-    "date": "2026-10-24"
   }
 ]

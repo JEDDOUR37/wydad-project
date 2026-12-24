@@ -27,12 +27,12 @@
     {
       "pos": 3,
       "team": "Wydad Casablanca",
-      "p": 9,
+      "p": 10,
       "w": 5,
       "d": 3,
-      "l": 1,
-      "gf": 12,
-      "ga": 4,
+      "l": 2,
+      "gf": 14,
+      "ga": 7,
       "pts": 18
     },
     {
@@ -59,17 +59,6 @@
     },
     {
       "pos": 6,
-      "team": "Maghreb de Fès",
-      "p": 9,
-      "w": 4,
-      "d": 3,
-      "l": 2,
-      "gf": 7,
-      "ga": 5,
-      "pts": 15
-    },
-    {
-      "pos": 7,
       "team": "Renaissance Berkane",
       "p": 9,
       "w": 3,
@@ -80,7 +69,29 @@
       "pts": 15
     },
     {
+      "pos": 7,
+      "team": "Raja Casablanca",
+      "p": 9,
+      "w": 4,
+      "d": 3,
+      "l": 2,
+      "gf": 12,
+      "ga": 10,
+      "pts": 15
+    },
+    {
       "pos": 8,
+      "team": "Maghreb de Fès",
+      "p": 9,
+      "w": 4,
+      "d": 3,
+      "l": 2,
+      "gf": 7,
+      "ga": 5,
+      "pts": 15
+    },
+    {
+      "pos": 9,
       "team": "Hassania Agadir",
       "p": 11,
       "w": 4,
@@ -91,7 +102,7 @@
       "pts": 15
     },
     {
-      "pos": 9,
+      "pos": 10,
       "team": "FUS Rabat",
       "p": 10,
       "w": 3,
@@ -100,17 +111,6 @@
       "gf": 9,
       "ga": 8,
       "pts": 13
-    },
-    {
-      "pos": 10,
-      "team": "Raja Casablanca",
-      "p": 8,
-      "w": 3,
-      "d": 3,
-      "l": 2,
-      "gf": 9,
-      "ga": 8,
-      "pts": 12
     },
     {
       "pos": 11,
