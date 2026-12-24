@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "Highlightly",
   "table": [
     {
@@ -37,6 +37,17 @@
     },
     {
       "pos": 4,
+      "team": "FAR Rabat",
+      "p": 9,
+      "w": 5,
+      "d": 2,
+      "l": 2,
+      "gf": 12,
+      "ga": 6,
+      "pts": 17
+    },
+    {
+      "pos": 5,
       "team": "Ittihad Tanger",
       "p": 11,
       "w": 5,
@@ -45,17 +56,6 @@
       "gf": 11,
       "ga": 12,
       "pts": 17
-    },
-    {
-      "pos": 5,
-      "team": "Renaissance Berkane",
-      "p": 9,
-      "w": 3,
-      "d": 6,
-      "l": 0,
-      "gf": 11,
-      "ga": 6,
-      "pts": 15
     },
     {
       "pos": 6,
@@ -70,6 +70,17 @@
     },
     {
       "pos": 7,
+      "team": "Renaissance Berkane",
+      "p": 9,
+      "w": 3,
+      "d": 6,
+      "l": 0,
+      "gf": 11,
+      "ga": 6,
+      "pts": 15
+    },
+    {
+      "pos": 8,
       "team": "Hassania Agadir",
       "p": 11,
       "w": 4,
@@ -78,17 +89,6 @@
       "gf": 18,
       "ga": 17,
       "pts": 15
-    },
-    {
-      "pos": 8,
-      "team": "FAR Rabat",
-      "p": 8,
-      "w": 4,
-      "d": 2,
-      "l": 2,
-      "gf": 10,
-      "ga": 6,
-      "pts": 14
     },
     {
       "pos": 9,
@@ -137,12 +137,12 @@
     {
       "pos": 13,
       "team": "Amal Tiznit",
-      "p": 9,
+      "p": 10,
       "w": 2,
       "d": 3,
-      "l": 4,
+      "l": 5,
       "gf": 10,
-      "ga": 14,
+      "ga": 16,
       "pts": 9
     },
     {
