@@ -12,5 +12,26 @@
     "competition": "Botola Pro",
     "round": 8,
     "dateISO": "2026-12-30T18:00:00.000Z"
+  },
+  {
+    "home": "Renaissance Berkane",
+    "away": "Wydad",
+    "competition": "Botola Pro",
+    "round": 13,
+    "dateISO": "2027-02-21T15:00:00.000Z"
+  },
+  {
+    "home": "Wydad",
+    "away": "Ittihad Tanger",
+    "competition": "Botola Pro",
+    "round": 14,
+    "dateISO": "2027-02-28T15:00:00.000Z"
+  },
+  {
+    "home": "FUS Rabat",
+    "away": "Wydad",
+    "competition": "Botola Pro",
+    "round": 15,
+    "dateISO": "2027-03-07T15:00:00.000Z"
   }
 ]
