@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "Highlightly",
   "table": [
     {
@@ -69,17 +69,6 @@
       "pts": 15
     },
     {
-      "pos": 7,
-      "team": "Raja Casablanca",
-      "p": 9,
-      "w": 4,
-      "d": 3,
-      "l": 2,
-      "gf": 12,
-      "ga": 10,
-      "pts": 15
-    },
-    {
       "pos": 8,
       "team": "Maghreb de Fès",
       "p": 9,
@@ -88,6 +77,17 @@
       "l": 2,
       "gf": 7,
       "ga": 5,
+      "pts": 15
+    },
+    {
+      "pos": 8,
+      "team": "Raja Casablanca",
+      "p": 9,
+      "w": 4,
+      "d": 3,
+      "l": 2,
+      "gf": 12,
+      "ga": 10,
       "pts": 15
     },
     {
