@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "source": "Highlightly",
   "table": [
     {
@@ -26,6 +26,17 @@
     },
     {
       "pos": 3,
+      "team": "FAR Rabat",
+      "p": 10,
+      "w": 6,
+      "d": 2,
+      "l": 2,
+      "gf": 13,
+      "ga": 6,
+      "pts": 20
+    },
+    {
+      "pos": 4,
       "team": "Wydad Casablanca",
       "p": 10,
       "w": 5,
@@ -34,17 +45,6 @@
       "gf": 14,
       "ga": 7,
       "pts": 18
-    },
-    {
-      "pos": 4,
-      "team": "FAR Rabat",
-      "p": 9,
-      "w": 5,
-      "d": 2,
-      "l": 2,
-      "gf": 12,
-      "ga": 6,
-      "pts": 17
     },
     {
       "pos": 5,
@@ -114,6 +114,17 @@
     },
     {
       "pos": 11,
+      "team": "UTS Rabat",
+      "p": 12,
+      "w": 3,
+      "d": 3,
+      "l": 6,
+      "gf": 6,
+      "ga": 9,
+      "pts": 12
+    },
+    {
+      "pos": 12,
       "team": "Difaa El Jadida",
       "p": 9,
       "w": 3,
@@ -121,17 +132,6 @@
       "l": 4,
       "gf": 16,
       "ga": 18,
-      "pts": 11
-    },
-    {
-      "pos": 12,
-      "team": "UTS Rabat",
-      "p": 11,
-      "w": 3,
-      "d": 2,
-      "l": 6,
-      "gf": 6,
-      "ga": 9,
       "pts": 11
     },
     {
@@ -159,24 +159,24 @@
     {
       "pos": 15,
       "team": "Moghreb Tétouan",
-      "p": 11,
+      "p": 12,
       "w": 1,
       "d": 4,
-      "l": 6,
+      "l": 7,
       "gf": 4,
-      "ga": 13,
+      "ga": 14,
       "pts": 7
     },
     {
       "pos": 16,
       "team": "CR Khemis Zemamra",
-      "p": 11,
+      "p": 12,
       "w": 0,
-      "d": 4,
+      "d": 5,
       "l": 7,
       "gf": 8,
       "ga": 18,
-      "pts": 4
+      "pts": 5
     }
   ]
 }
