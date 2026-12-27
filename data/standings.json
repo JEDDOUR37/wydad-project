@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "source": "Highlightly",
   "table": [
     {
@@ -81,17 +81,6 @@
     },
     {
       "pos": 8,
-      "team": "Raja Casablanca",
-      "p": 9,
-      "w": 4,
-      "d": 3,
-      "l": 2,
-      "gf": 12,
-      "ga": 10,
-      "pts": 15
-    },
-    {
-      "pos": 9,
       "team": "Hassania Agadir",
       "p": 11,
       "w": 4,
@@ -99,6 +88,17 @@
       "l": 4,
       "gf": 18,
       "ga": 17,
+      "pts": 15
+    },
+    {
+      "pos": 9,
+      "team": "Raja Casablanca",
+      "p": 9,
+      "w": 4,
+      "d": 3,
+      "l": 2,
+      "gf": 12,
+      "ga": 10,
       "pts": 15
     },
     {
