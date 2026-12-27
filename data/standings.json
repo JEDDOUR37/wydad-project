@@ -40,33 +40,33 @@
       "team": "Wydad Casablanca",
       "p": 11,
       "w": 5,
-      "d": 3,
-      "l": 3,
-      "gf": 14,
-      "ga": 8,
-      "pts": 18
+      "d": 4,
+      "l": 2,
+      "gf": 16,
+      "ga": 9,
+      "pts": 19
     },
     {
       "pos": 5,
-      "team": "Hassania Agadir",
-      "p": 12,
-      "w": 5,
-      "d": 3,
-      "l": 4,
-      "gf": 19,
-      "ga": 17,
-      "pts": 18
-    },
-    {
-      "pos": 6,
       "team": "Ittihad Tanger",
       "p": 12,
       "w": 5,
       "d": 3,
       "l": 4,
-      "gf": 11,
-      "ga": 12,
+      "gf": 12,
+      "ga": 13,
       "pts": 18
+    },
+    {
+      "pos": 6,
+      "team": "Renaissance Berkane",
+      "p": 10,
+      "w": 3,
+      "d": 7,
+      "l": 0,
+      "gf": 11,
+      "ga": 6,
+      "pts": 16
     },
     {
       "pos": 7,
@@ -81,14 +81,14 @@
     },
     {
       "pos": 8,
-      "team": "Renaissance Berkane",
-      "p": 9,
-      "w": 3,
-      "d": 6,
-      "l": 0,
-      "gf": 11,
-      "ga": 6,
-      "pts": 15
+      "team": "Hassania Agadir",
+      "p": 12,
+      "w": 4,
+      "d": 4,
+      "l": 4,
+      "gf": 20,
+      "ga": 19,
+      "pts": 16
     },
     {
       "pos": 9,
@@ -114,6 +114,17 @@
     },
     {
       "pos": 11,
+      "team": "Difaa El Jadida",
+      "p": 10,
+      "w": 3,
+      "d": 3,
+      "l": 4,
+      "gf": 16,
+      "ga": 18,
+      "pts": 12
+    },
+    {
+      "pos": 12,
       "team": "UTS Rabat",
       "p": 12,
       "w": 3,
@@ -124,7 +135,7 @@
       "pts": 12
     },
     {
-      "pos": 12,
+      "pos": 13,
       "team": "Amal Tiznit",
       "p": 11,
       "w": 3,
@@ -135,25 +146,14 @@
       "pts": 12
     },
     {
-      "pos": 13,
-      "team": "Difaa El Jadida",
-      "p": 9,
-      "w": 3,
-      "d": 2,
-      "l": 4,
-      "gf": 16,
-      "ga": 18,
-      "pts": 11
-    },
-    {
       "pos": 14,
       "team": "Widad Témara",
       "p": 11,
       "w": 2,
       "d": 4,
       "l": 5,
-      "gf": 10,
-      "ga": 13,
+      "gf": 11,
+      "ga": 14,
       "pts": 9
     },
     {
