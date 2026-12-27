@@ -1,13 +1,6 @@
 [
   {
     "home": "Wydad",
-    "away": "Hassania Agadir",
-    "competition": "Botola Pro",
-    "round": 12,
-    "dateISO": "2026-12-27T18:00:00.000Z"
-  },
-  {
-    "home": "Wydad",
     "away": "FAR Rabat",
     "competition": "Botola Pro",
     "round": 8,
@@ -33,5 +26,12 @@
     "competition": "Botola Pro",
     "round": 15,
     "dateISO": "2027-03-07T15:00:00.000Z"
+  },
+  {
+    "home": "Widad Témara",
+    "away": "Wydad",
+    "competition": "Botola Pro",
+    "round": 16,
+    "dateISO": "2027-04-25T15:00:00.000Z"
   }
 ]
