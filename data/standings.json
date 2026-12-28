@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "source": "Highlightly",
   "table": [
     {
@@ -125,17 +125,6 @@
     },
     {
       "pos": 12,
-      "team": "UTS Rabat",
-      "p": 12,
-      "w": 3,
-      "d": 3,
-      "l": 6,
-      "gf": 6,
-      "ga": 9,
-      "pts": 12
-    },
-    {
-      "pos": 13,
       "team": "Amal Tiznit",
       "p": 11,
       "w": 3,
@@ -143,6 +132,17 @@
       "l": 5,
       "gf": 12,
       "ga": 17,
+      "pts": 12
+    },
+    {
+      "pos": 13,
+      "team": "UTS Rabat",
+      "p": 12,
+      "w": 3,
+      "d": 3,
+      "l": 6,
+      "gf": 6,
+      "ga": 9,
       "pts": 12
     },
     {
