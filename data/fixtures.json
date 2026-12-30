@@ -1,12 +1,5 @@
 [
   {
-    "home": "Wydad",
-    "away": "FAR Rabat",
-    "competition": "Botola Pro",
-    "round": 8,
-    "dateISO": "2026-12-30T18:00:00.000Z"
-  },
-  {
     "home": "Renaissance Berkane",
     "away": "Wydad",
     "competition": "Botola Pro",
@@ -33,5 +26,12 @@
     "competition": "Botola Pro",
     "round": 16,
     "dateISO": "2027-04-25T15:00:00.000Z"
+  },
+  {
+    "home": "Wydad",
+    "away": "Difaa El Jadida",
+    "competition": "Botola Pro",
+    "round": 17,
+    "dateISO": "2027-04-29T15:00:00.000Z"
   }
 ]
