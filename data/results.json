@@ -1,5 +1,14 @@
 [
   {
+    "round": 8,
+    "home": "Wydad",
+    "away": "FAR Rabat",
+    "score": "1 – 0",
+    "result": "win",
+    "comp": "Botola Pro",
+    "date": "2026-12-30"
+  },
+  {
     "round": 12,
     "home": "Wydad",
     "away": "Hassania Agadir",
@@ -34,14 +43,5 @@
     "result": "win",
     "comp": "Botola Pro",
     "date": "2026-12-06"
-  },
-  {
-    "round": 7,
-    "home": "Kawkab Marrakech",
-    "away": "Wydad",
-    "score": "2 – 1",
-    "result": "loss",
-    "comp": "Botola Pro",
-    "date": "2026-11-07"
   }
 ]
